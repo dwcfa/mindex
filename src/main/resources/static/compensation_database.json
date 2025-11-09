@@ -1,0 +1,14 @@
+[
+  {
+    "id": "7a3c8f2e-91d4-4b6a-8e5c-2f9d4a1b7c8e",
+    "employeeId": "16a596ae-edd3-4847-99fe-c4518e82c86f",
+    "salary": 150000,
+    "effectiveDate": "2024-01-01"
+  },
+  {
+    "id": "b5e9f1c3-4d7a-4f2b-9c8e-1a6d5b3f8e2c",
+    "employeeId": "16a596ae-edd3-4847-99fe-c4518e82c86f",
+    "salary": 160000,
+    "effectiveDate": "2025-01-01"
+  }
+]
